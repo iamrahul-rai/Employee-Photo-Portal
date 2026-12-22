@@ -1,0 +1,7 @@
+employee_id,name,department,designation,email,phone
+EMP001,Sample Employee 001,Sales,Executive,emp001@example.com,
+EMP002,Sample Employee 002,IT,Executive,emp002@example.com,
+EMP003,Sample Employee 003,Accounts,Executive,emp003@example.com,
+EMP004,Sample Employee 004,Operations,Executive,emp004@example.com,
+EMP005,Sample Employee 005,HR,Executive,emp005@example.com,
+EMP006,Sample Employee 006,Sales,Executive,emp006@example.com,
